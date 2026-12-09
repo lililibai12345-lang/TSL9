@@ -1,0 +1,20 @@
+name: TSL9
+options:
+  bundleIdPrefix: app.tsl9
+  deploymentTarget:
+    iOS: "15.0"
+targets:
+  TSL9:
+    type: application
+    platform: iOS
+    sources:
+      - path: TSL9
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tsl9.control
+        PRODUCT_NAME: TSL9
+        INFOPLIST_KEY_CFBundleDisplayName: TSL9
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
